@@ -178,6 +178,61 @@
     "topic": "Other Topics"
   },
   {
+    "badge": "arXiv-2611.41408",
+    "authorship": "co-first",
+    "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+    "authors": "Xuanming Shang*, Yuhang Han*, Yan Shu*, Dingning Liu, Li Ding, Tao Qiang, Zhiqi Shao, Zequn Yang, Yanfeng Wang✉",
+    "venue": "arXiv preprint arXiv:2611.41408, 2026",
+    "topic": "AI Memory",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.41408"
+      },
+      {
+        "label": "project page",
+        "url": "https://shadow-weave.github.io/PMM/"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/Shadow-Weave/PMM"
+      },
+      {
+        "label": "PMM-9B",
+        "url": "https://huggingface.co/Shadow-Weave/PMM-9B"
+      },
+      {
+        "label": "PMM-4B",
+        "url": "https://huggingface.co/Shadow-Weave/PMM-4B"
+      },
+      {
+        "label": "memory",
+        "url": "https://huggingface.co/datasets/Shadow-Weave/PMM-Memory"
+      }
+    ],
+    "stars": "Shadow-Weave/PMM",
+    "kind": "preprint"
+  },
+  {
+    "badge": "arXiv-2611.39353",
+    "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+    "authors": "Hangui Lin*, Yan Shu*, Zequn Yang*, Xuanming Shang, Yuhang Han, Wenbin Duan, Teng Long",
+    "venue": "arXiv preprint arXiv:2611.39353, 2026",
+    "topic": "Visual Reasoning",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.39353"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/Sammy20207109/LIFE-VLR"
+      }
+    ],
+    "stars": "Sammy20207109/LIFE-VLR",
+    "kind": "preprint"
+  },
+  {
     "badge": "arXiv-2610.32324",
     "authorship": "co-first",
     "title": "From Visual Affinity to Learning Credit in Multimodal Reinforcement Learning",
