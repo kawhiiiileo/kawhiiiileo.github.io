@@ -2,8 +2,9 @@
 
 The homepage reads `gs_data_shieldsio.json` when it loads. It checks that
 the snapshot belongs to the linked Scholar profile and shows its sync date. An
-individual paper uses the snapshot count when its title matches a single Scholar
-record. The saved counts in `_data/academic.json` and `_data/publications.json` cover missing snapshots and
+individual paper uses the snapshot count and links to its Scholar entry when its
+title matches a single Scholar record. Saved counts use the same Shields badge
+style and link to a title search. The saved counts in `_data/academic.json` and `_data/publications.json` cover missing snapshots and
 unmatched papers.
 
 The GitHub Pages workflow attempts a refresh every six hours and on manual runs.

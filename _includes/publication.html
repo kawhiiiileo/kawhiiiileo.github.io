@@ -1,30 +1,38 @@
 {% assign paper = include.paper %}
-{% assign authors = paper.authors | escape | replace: 'Yuhang Han', '<strong>Yuhang Han</strong>' | replace: 'Y Han,', '<strong>Y Han</strong>,' %}
-<li class="publication" data-paper-title="{{ paper.title | escape }}">
+{% assign badge_slug = paper.badge | slugify %}
+{% assign venue_badge = '/assets/badges/' | append: badge_slug | append: '.svg' %}
+{% case paper.kind %}
+  {% when 'journal' %}{% assign badge_color = '49846a' %}
+  {% when 'preprint' %}{% assign badge_color = 'B31B1B' %}
+  {% when 'report' %}{% assign badge_color = '815989' %}
+  {% else %}{% assign badge_color = 'blue' %}
+{% endcase %}
+{% assign badge_label = paper.badge | url_encode | replace: '+', '%20' %}
+{% assign venue_url = 'https://img.shields.io/badge/' | append: badge_label | append: '-' | append: badge_color | append: '?style=flat-square' %}
+{% capture venue_image %}{% include shields-badge.html path=venue_badge url=venue_url alt=paper.badge %}{% endcapture %}
+{% assign authors = paper.authors | escape | replace: 'Yuhang Han', '<u>Yuhang Han</u>' | replace: 'Y Han,', '<u>Y Han</u>,' %}
+<p class="publication" data-paper-title="{{ paper.title | escape }}">
   {% if paper.badgeUrl %}
-    <a class="publication-venue" href="{{ paper.badgeUrl }}">{{ paper.badge }}</a>
+    <a href="{{ paper.badgeUrl }}">{{ venue_image | strip }}</a>
   {% else %}
-    <span class="publication-venue">{{ paper.badge }}</span>
+    {{ venue_image | strip }}
   {% endif %}
-  {% if paper.authors %}{{ authors }}. {% endif %}
-  <strong class="publication-title">{{ paper.title }}</strong>.
-  <em>{{ paper.venue }}</em>.
-  {% if paper.note %}<span class="publication-note">{{ paper.note }}.</span>{% endif %}
+  {% if paper.authors %}{{ authors }}, {% endif %}
+  &quot;<strong class="publication-title">{{ paper.title | escape }}</strong>&quot;.
+  {% if paper.kind == 'conference' or paper.kind == 'journal' %}In {% endif %}<em>{{ paper.venue | escape }}</em>.
+  {% if paper.note %}<span class="publication-note">{{ paper.note }}</span>{% endif %}
   {% if paper.contribution %}<span class="publication-note">{{ paper.contribution }}.</span>{% endif %}
   {% for link in paper.links %}
-    <span class="publication-link">[<a href="{{ link.url }}">{{ link.label }}</a>]</span>
+    <span class="publication-link">[<a href="{{ link.url | escape }}">{{ link.label | escape }}</a>]</span>
   {% endfor %}
-  <span class="paper-citations" data-paper-citations {% unless paper.citations %}hidden{% endunless %}>{{ paper.citations }} citations</span>
-  {% if paper.stars %}
-    <a class="pub-stars" href="https://github.com/{{ paper.stars }}" aria-label="GitHub stars for {{ paper.stars }}">
-      <img src="https://img.shields.io/github/stars/{{ paper.stars }}?style=social&amp;label=Stars" alt="GitHub stars" height="17" loading="lazy">
-    </a>
-  {% endif %}
   {% if paper.image %}
     {% assign figure_url = '/images/papers/' | append: paper.image | relative_url %}
-    <details class="publication-figure">
-      <summary>View figure</summary>
-      <a href="{{ figure_url }}"><img src="{{ figure_url }}" alt="{{ paper.imageAlt | escape }}" loading="lazy" decoding="async"></a>
-    </details>
+    <span class="publication-link">[<a href="{{ figure_url }}" aria-label="{{ paper.imageAlt | escape }}">figure</a>]</span>
   {% endif %}
-</li>
+  <a class="paper_citations_badges" data-paper-citations href="https://scholar.google.com/scholar?q={{ paper.title | url_encode }}" target="_blank" rel="noopener noreferrer" {% unless paper.citations %}hidden{% endunless %}>{% if paper.citations %}{% assign citation_badge = '/assets/badges/citations-' | append: paper.citations | append: '.svg' %}{% assign citation_url = 'https://img.shields.io/badge/citations-' | append: paper.citations | append: '-blue?style=social&logo=googlescholar' %}{% assign citation_alt = 'citations: ' | append: paper.citations %}{% include shields-badge.html path=citation_badge url=citation_url alt=citation_alt %}{% endif %}</a>
+  {% if paper.stars %}
+    <a class="pub-stars" href="https://github.com/{{ paper.stars }}" aria-label="GitHub stars for {{ paper.stars }}">
+      <img class="publication-badge" src="https://img.shields.io/github/stars/{{ paper.stars }}?style=social&amp;label=Stars" alt="GitHub stars" height="20" loading="lazy">
+    </a>
+  {% endif %}
+</p>

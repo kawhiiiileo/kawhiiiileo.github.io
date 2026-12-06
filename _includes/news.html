@@ -7,7 +7,7 @@
   </ul>
   {% if site.data.academic.older_news.size > 0 %}
     <details id="news-older" class="older-news">
-      <summary>Show earlier news</summary>
+      <summary class="news-toggle-btn"><span class="news-show-more">Show more</span><span class="news-show-less">Show less</span></summary>
       <ul class="news-list">
         {% for item in site.data.academic.older_news %}
           <li><span class="news-date">{{ item.date }}</span> {{ item.content | markdownify | remove_first: '<p>' | remove: '</p>' }}</li>

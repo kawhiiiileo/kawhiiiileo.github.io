@@ -1,0 +1,7 @@
+{%- assign cached_badge = site.static_files | where: 'path', include.path | first -%}
+{%- if cached_badge -%}
+  {%- assign badge_src = include.path | relative_url -%}
+{%- else -%}
+  {%- assign badge_src = include.url -%}
+{%- endif -%}
+<img class="publication-badge" src="{{ badge_src | escape }}" alt="{{ include.alt | escape }}" height="20">

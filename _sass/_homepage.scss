@@ -31,16 +31,31 @@
   white-space: nowrap;
 }
 
-.older-news summary,
-.publication-figure summary {
+.news-toggle-btn {
+  display: inline-block;
+  border: 1px solid #224b8d;
+  background: #fff;
   color: #224b8d;
+  padding: 4px 10px;
+  font-size: 0.9rem;
   cursor: pointer;
+  margin: 4px 0 10px;
+  list-style: none;
 }
 
-.older-news summary {
-  display: list-item;
-  margin: 0.35em 0;
-  font-size: 0.9em;
+.news-toggle-btn::-webkit-details-marker {
+  display: none;
+}
+
+.older-news[open] .news-toggle-btn,
+.news-toggle-btn:hover {
+  background: #224b8d;
+  color: #fff;
+}
+
+.older-news:not([open]) .news-show-less,
+.older-news[open] .news-show-more {
+  display: none;
 }
 
 .pub-toggle {
@@ -75,67 +90,22 @@
   display: none;
 }
 
-.publication-list {
-  list-style: none;
-  padding-left: 0;
-
-  li {
-    margin-bottom: 0.9em;
-  }
-}
-
-.publication-venue {
-  display: inline-block;
-  margin-right: 0.3em;
-  padding: 0 0.4em;
-  background: #224b8d;
-  color: #fff;
-  font-size: 0.72em;
-  vertical-align: 0.1em;
-  white-space: nowrap;
-}
-
-a.publication-venue:visited,
-a.publication-venue:hover {
-  color: #fff;
+.publication-badge {
+  height: 20px;
+  width: auto;
+  vertical-align: middle;
 }
 
 .publication-link {
   display: inline-block;
 }
 
-.publication-figure {
-  margin-top: 0.2em;
-  font-size: 0.85em;
-
-  img {
-    display: block;
-    max-height: 420px;
-    max-width: 100%;
-    margin-top: 0.5em;
-    object-fit: contain;
-    object-position: left;
-  }
-}
-
-.paper-citations {
-  color: #525c61;
-  font-size: 0.85em;
-}
-
-.pub-stars img {
-  height: 17px;
-  width: auto;
-  vertical-align: middle;
+.publication-list {
+  scroll-margin-top: 4rem;
 }
 
 .scholar-count {
-  margin-bottom: 0.25em;
-}
-
-.scholar-date {
-  color: #525c61;
-  font-size: 0.85em;
+  margin: 0.35em 0 1em;
 }
 
 .experience-list {

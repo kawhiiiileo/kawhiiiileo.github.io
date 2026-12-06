@@ -1,36 +1,30 @@
 {% assign academic = site.data.academic %}
 {% assign papers = site.data.publications %}
+{% assign publication_groups = 'conference|Peer-reviewed Conference;journal|Peer-reviewed Journal;preprint|Preprints & Under Submission;report|Thesis & Report' | split: ';' %}
 <section id="publications" aria-labelledby="research-heading" data-research>
   <h2 id="research-heading">🔬 Research</h2>
-  <p class="scholar-count">
-    <a href="{{ site.author.googlescholar }}" data-scholar-snapshot="{{ '/gs_data_shieldsio.json' | relative_url }}">
-      Google Scholar citations <strong data-scholar-total>{{ academic.citations }}</strong>
-    </a>
-    <span class="scholar-date">· <span data-scholar-date-label>Saved</span> <time data-scholar-date datetime="{{ academic.citations_saved_on }}">{{ academic.citations_saved_on | date: '%b %-d, %Y' }}</time></span>
-  </p>
 
   <div class="pub-toggle" role="group" aria-label="Research view">
     <button type="button" class="pub-toggle-btn is-active" aria-controls="pub-all" aria-pressed="true">All Publications</button>
-    <button type="button" class="pub-toggle-btn" aria-controls="pub-focus" aria-pressed="false">Research Focus</button>
-    <button type="button" class="pub-toggle-btn" aria-controls="preprints" aria-pressed="false">Preprints</button>
+    <button type="button" class="pub-toggle-btn" aria-controls="pub-selected" aria-pressed="false">Research Focus</button>
   </div>
 
   <div id="pub-all" class="pub-panel">
-    <h3>First &amp; Co-first Author</h3>
-    <ul class="publication-list">
-      {% for paper in papers %}
-        {% if paper.authorship %}{% include publication.html paper=paper %}{% endif %}
-      {% endfor %}
-    </ul>
-    <h3>Other Work</h3>
-    <ul class="publication-list">
-      {% for paper in papers %}
-        {% unless paper.authorship %}{% include publication.html paper=paper %}{% endunless %}
-      {% endfor %}
-    </ul>
+    <p class="scholar-count">
+      <a class="all_citation_badges" href="{{ site.author.googlescholar | escape }}" data-scholar-snapshot="{{ '/gs_data_shieldsio.json' | relative_url }}" data-saved-on="{{ academic.citations_saved_on }}" title="Saved {{ academic.citations_saved_on | date: '%b %-d, %Y' }}" target="_blank" rel="noopener noreferrer">{% assign total_badge = '/assets/badges/paper-citations-' | append: academic.citations | append: '.svg' %}{% assign total_url = 'https://img.shields.io/badge/Paper%20Citations-' | append: academic.citations | append: '-blue?style=social&logo=googlescholar' %}{% assign total_alt = 'Paper Citations: ' | append: academic.citations %}{% include shields-badge.html path=total_badge url=total_url alt=total_alt %}</a>
+    </p>
+    {% for group in publication_groups %}
+      {% assign fields = group | split: '|' %}
+      {% assign kind = fields[0] %}
+      {% assign group_papers = papers | where: 'kind', kind %}
+      <div class="publication-list"{% if kind == 'preprint' %} id="preprints"{% endif %}>
+        <h3>{{ fields[1] | escape }}</h3>
+        {% for paper in group_papers %}{% include publication.html paper=paper %}{% endfor %}
+      </div>
+    {% endfor %}
   </div>
 
-  <div id="pub-focus" class="pub-panel research-directions" hidden>
+  <div id="pub-selected" class="pub-panel research-directions" hidden>
     <h3>Research Interests</h3>
     <ul>
       {% for interest in academic.research_interests %}
@@ -45,18 +39,10 @@
     </ul>
     {% assign topics = papers | group_by: 'topic' %}
     {% for topic in topics %}
-      <h3 class="research-title">{{ topic.name }}</h3>
-      <ul class="publication-list">
+      <div class="publication-list">
+        <h3 class="research-title">{{ topic.name }}</h3>
         {% for paper in topic.items %}{% include publication.html paper=paper %}{% endfor %}
-      </ul>
+      </div>
     {% endfor %}
-  </div>
-
-  <div id="preprints" class="pub-panel" hidden>
-    <h3>Preprints</h3>
-    <ul class="publication-list">
-      {% assign preprints = papers | where: 'kind', 'preprint' %}
-      {% for paper in preprints %}{% include publication.html paper=paper %}{% endfor %}
-    </ul>
   </div>
 </section>

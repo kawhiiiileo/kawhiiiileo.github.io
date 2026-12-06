@@ -18,32 +18,27 @@ if (research) {
   }
 
   function syncResearchHash() {
-    if (window.location.hash === "#preprints") {
-      showPanel("preprints");
-    } else if (window.location.hash === "#publications") {
+    if (["#publications", "#preprints"].includes(window.location.hash)) {
       showPanel("pub-all");
+      if (window.location.hash === "#preprints") {
+        window.requestAnimationFrame(() => document.getElementById("preprints").scrollIntoView());
+      }
     }
   }
 
   for (const button of buttons) {
     button.addEventListener("click", () => {
-      const panelId = button.getAttribute("aria-controls");
-      showPanel(panelId);
-      if (panelId === "preprints" || window.location.hash === "#preprints") {
-        const hash = panelId === "preprints" ? "#preprints" : "#publications";
-        window.history.replaceState(window.history.state, "", hash);
+      showPanel(button.getAttribute("aria-controls"));
+      if (window.location.hash === "#preprints") {
+        window.history.replaceState(window.history.state, "", "#publications");
       }
     });
   }
 
   syncResearchHash();
   window.addEventListener("hashchange", syncResearchHash);
-  if (window.location.hash === "#preprints") {
-    window.requestAnimationFrame(() => research.scrollIntoView());
-  }
 
   const scholar = research.querySelector("[data-scholar-snapshot]");
-  const savedDate = research.querySelector("[data-scholar-date]");
   const authorId = new URL(scholar.href).searchParams.get("user");
   const dateFormat = new Intl.DateTimeFormat("en", {
     month: "short",
@@ -54,6 +49,26 @@ if (research) {
 
   function titleKey(title) {
     return title.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  }
+
+  function updateCitationBadge(link, label, count, title) {
+    const alt = label + ": " + count;
+    if (link.querySelector("img")?.alt === alt) {
+      if (title) link.title = title;
+      return;
+    }
+
+    const image = new Image();
+    image.className = "publication-badge";
+    image.alt = alt;
+    image.height = 20;
+    image.addEventListener("load", () => {
+      link.replaceChildren(image);
+      if (title) link.title = title;
+      link.hidden = false;
+    }, { once: true });
+    image.src = "https://img.shields.io/badge/" + encodeURIComponent(label) + "-" + count +
+      "-blue?style=social&logo=googlescholar";
   }
 
   async function refreshScholarCounts() {
@@ -70,7 +85,7 @@ if (research) {
       !Number.isFinite(timestamp) || !Array.isArray(publications) || publications.length === 0
     ) return;
 
-    const counts = new Map();
+    const papersByTitle = new Map();
     for (const publication of publications) {
       const { id, title, citations } = publication ?? {};
       if (
@@ -79,22 +94,20 @@ if (research) {
         !Number.isSafeInteger(citations) || citations < 0
       ) return;
       const key = titleKey(title);
-      counts.set(key, counts.has(key) ? null : citations);
+      papersByTitle.set(key, papersByTitle.has(key) ? null : { id, citations });
     }
 
-    if (timestamp >= Date.parse(savedDate.dateTime)) {
-      research.querySelector("[data-scholar-total]").textContent = total.toLocaleString("en-US");
-      research.querySelector("[data-scholar-date-label]").textContent = "Synced";
-      savedDate.dateTime = updated;
-      savedDate.textContent = dateFormat.format(new Date(timestamp));
+    if (timestamp >= Date.parse(scholar.dataset.savedOn)) {
+      updateCitationBadge(scholar, "Paper Citations", total, "Synced " + dateFormat.format(new Date(timestamp)));
     }
 
     for (const paper of research.querySelectorAll("[data-paper-title]")) {
-      const count = counts.get(titleKey(paper.dataset.paperTitle));
-      if (!Number.isSafeInteger(count)) continue;
+      const match = papersByTitle.get(titleKey(paper.dataset.paperTitle));
+      if (!match) continue;
       const badge = paper.querySelector("[data-paper-citations]");
-      badge.textContent = count.toLocaleString("en-US") + " citations";
-      badge.hidden = false;
+      const params = new URLSearchParams({ view_op: "view_citation", citation_for_view: match.id });
+      badge.href = "https://scholar.google.com/citations?" + params;
+      updateCitationBadge(badge, "citations", match.citations);
     }
   }
 
