@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="{{ site.lang }}" class="js">
+  <head>
+    {% include head.html %}
+  </head>
+  <body>
+    {% include browser-upgrade.html %}
+    {% include masthead.html %}
+
+    <div id="main" role="main">
+      {% include sidebar.html %}
+      <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+        <div class="page__inner-wrap">
+          <div class="page__content" itemprop="text">
+            {{ content }}
+          </div>
+        </div>
+      </article>
+    </div>
+
+    {% include scripts.html %}
+  </body>
+</html>

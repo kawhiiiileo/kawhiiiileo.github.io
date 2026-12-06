@@ -1,8 +1,6 @@
 # Homepage design and image sources
 
-The homepage uses its original compact layout, restored from the backup made before the Jun Cen template change. Current profile data, research links, and organization logos are retained. The publication list uses the original text layout; paper figures and their metadata remain available locally.
-
-Images are stored locally under `public/images/` so the site does not depend on third-party image servers. Figures belong to the corresponding papers and projects; the homepage links to those sources.
+The homepage uses the AcadHomepage layout from [bighuang624](https://github.com/bighuang624/bighuang624.github.io). The local `images/` directory keeps the original paper figures and organization logos at their existing web paths. Publication figures can be expanded directly from each entry.
 
 | Local file | Source |
 | --- | --- |
@@ -22,4 +20,4 @@ Images are stored locally under `public/images/` so the site does not depend on 
 | `organizations/epic.jpg` | [SJTU EPIC Lab official GitHub account](https://github.com/SJTU-EPIC-Lab), profile logo |
 | `organizations/westlake.png` | [Westlake Autonomous Intelligence Lab](https://westlake-autolab.github.io/), university logo at `assets/img/WU.png` |
 
-The page uses a solid light-gray background with a white content panel. The portrait is the original user-provided `public/avatar.png`. The goose is the existing inline SVG. Citation counts remain manually supplied (206 total; FiCoCo 62; LUFFD-YOLO 66).
+The portrait is the user-provided `avatar.png`. Google Scholar citation counts use the saved values in `_data/` when a current snapshot is unavailable.

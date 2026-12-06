@@ -1,0 +1,25 @@
+<section id="experience" aria-labelledby="experience-heading">
+  <h2 id="experience-heading">🎓 Experience</h2>
+  <ul class="experience-list">
+    {% for entry in site.data.academic.experiences %}
+      <li>
+        <img class="organization-logo" src="{{ '/images/organizations/' | append: entry.logo | relative_url }}" alt="" width="35" height="35" loading="lazy">
+        <div>
+          <strong><a href="{{ entry.organizationUrl }}">{{ entry.institution }}</a></strong>
+          <span class="experience-period">{{ entry.period }}</span>
+          <div>{{ entry.role }}{% if entry.location %} · {{ entry.location }}{% endif %}</div>
+          {% if entry.team %}<div>{{ entry.team }}</div>{% endif %}
+          {% if entry.advisor %}<div>Advisor · {{ entry.advisor }}</div>{% endif %}
+          <div>{{ entry.topic }}</div>
+          {% if entry.outputs.size > 0 %}
+            <div>
+              {% for output in entry.outputs %}
+                {% unless forloop.first %} · {% endunless %}<a href="{{ output.url }}">{{ output.text }}</a>
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

@@ -1,0 +1,30 @@
+{% assign paper = include.paper %}
+{% assign authors = paper.authors | escape | replace: 'Yuhang Han', '<strong>Yuhang Han</strong>' | replace: 'Y Han,', '<strong>Y Han</strong>,' %}
+<li class="publication" data-paper-title="{{ paper.title | escape }}">
+  {% if paper.badgeUrl %}
+    <a class="publication-venue" href="{{ paper.badgeUrl }}">{{ paper.badge }}</a>
+  {% else %}
+    <span class="publication-venue">{{ paper.badge }}</span>
+  {% endif %}
+  {% if paper.authors %}{{ authors }}. {% endif %}
+  <strong class="publication-title">{{ paper.title }}</strong>.
+  <em>{{ paper.venue }}</em>.
+  {% if paper.note %}<span class="publication-note">{{ paper.note }}.</span>{% endif %}
+  {% if paper.contribution %}<span class="publication-note">{{ paper.contribution }}.</span>{% endif %}
+  {% for link in paper.links %}
+    <span class="publication-link">[<a href="{{ link.url }}">{{ link.label }}</a>]</span>
+  {% endfor %}
+  <span class="paper-citations" data-paper-citations {% unless paper.citations %}hidden{% endunless %}>{{ paper.citations }} citations</span>
+  {% if paper.stars %}
+    <a class="pub-stars" href="https://github.com/{{ paper.stars }}" aria-label="GitHub stars for {{ paper.stars }}">
+      <img src="https://img.shields.io/github/stars/{{ paper.stars }}?style=social&amp;label=Stars" alt="GitHub stars" height="17" loading="lazy">
+    </a>
+  {% endif %}
+  {% if paper.image %}
+    {% assign figure_url = '/images/papers/' | append: paper.image | relative_url %}
+    <details class="publication-figure">
+      <summary>View figure</summary>
+      <a href="{{ figure_url }}"><img src="{{ figure_url }}" alt="{{ paper.imageAlt | escape }}" loading="lazy" decoding="async"></a>
+    </details>
+  {% endif %}
+</li>

@@ -1,0 +1,18 @@
+<section id="news" aria-labelledby="news-heading">
+  <h2 id="news-heading">📢 News</h2>
+  <ul class="news-list">
+    {% for item in site.data.academic.recent_news %}
+      <li><span class="news-date">{{ item.date }}</span> {{ item.content | markdownify | remove_first: '<p>' | remove: '</p>' }}</li>
+    {% endfor %}
+  </ul>
+  {% if site.data.academic.older_news.size > 0 %}
+    <details id="news-older" class="older-news">
+      <summary>Show earlier news</summary>
+      <ul class="news-list">
+        {% for item in site.data.academic.older_news %}
+          <li><span class="news-date">{{ item.date }}</span> {{ item.content | markdownify | remove_first: '<p>' | remove: '</p>' }}</li>
+        {% endfor %}
+      </ul>
+    </details>
+  {% endif %}
+</section>

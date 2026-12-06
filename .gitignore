@@ -1,5 +1,13 @@
-node_modules/
-dist/
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/bundle/
 .DS_Store
 *.log
-*.tsbuildinfo
+__pycache__/
+.pytest_cache/
+dist/
+node_modules/
+public/gs_data_shieldsio.json

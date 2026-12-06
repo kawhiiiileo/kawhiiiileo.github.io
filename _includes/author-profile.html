@@ -1,0 +1,25 @@
+{% assign author = site.author %}
+<div class="profile_box" itemscope itemtype="https://schema.org/Person">
+  <div class="author__avatar">
+    <img src="{{ author.avatar | relative_url }}" class="author__avatar" alt="{{ author.name | escape }}" itemprop="image">
+  </div>
+  <div class="author__content">
+    <h3 class="author__name" itemprop="name">{{ author.name }} <span class="author__native-name" lang="zh-Hans">({{ author.name_cn }})</span></h3>
+    <p class="author__bio">{{ author.bio }}</p>
+  </div>
+  <div class="author__urls-wrapper">
+    <ul class="author__urls social-icons">
+      <li><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</li>
+      <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+      <li><a href="https://github.com/{{ author.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub</a></li>
+      <li><a href="{{ author.googlescholar }}"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+      <li><a href="{{ '/hanyh.pdf' | relative_url }}"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i> CV</a></li>
+    </ul>
+    <div class="author__urls_sm">
+      <a href="mailto:{{ author.email }}" aria-label="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+      <a href="https://github.com/{{ author.github }}" aria-label="GitHub"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
+      <a href="{{ author.googlescholar }}" aria-label="Google Scholar"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i></a>
+      <a href="{{ '/hanyh.pdf' | relative_url }}" aria-label="CV (PDF)"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</div>

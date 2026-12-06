@@ -1,9 +1,9 @@
 # Google Scholar citation counts
 
-The homepage reads `public/gs_data_shieldsio.json` when it loads. It checks that
+The homepage reads `gs_data_shieldsio.json` when it loads. It checks that
 the snapshot belongs to the linked Scholar profile and shows its sync date. An
 individual paper uses the snapshot count when its title matches a single Scholar
-record. The saved counts in `src/data/profile.ts` cover missing snapshots and
+record. The saved counts in `_data/academic.json` and `_data/publications.json` cover missing snapshots and
 unmatched papers.
 
 The GitHub Pages workflow attempts a refresh every six hours and on manual runs.

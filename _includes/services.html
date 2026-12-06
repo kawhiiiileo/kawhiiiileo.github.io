@@ -1,0 +1,17 @@
+<section id="services" aria-labelledby="services-heading">
+  <h2 id="services-heading">💼 Services</h2>
+  <h3>Conference Reviewer</h3>
+  <ul>
+    {% for service in site.data.academic.conference_services %}
+      <li><a href="{{ service.url }}">{{ service.name }}</a>{% if service.note %} ({{ service.note }}){% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% if site.data.academic.journal_services.size > 0 %}
+    <h3>Journal Reviewer</h3>
+    <ul>
+      {% for service in site.data.academic.journal_services %}
+        <li><a href="{{ service.url }}">{{ service.name }}</a>{% if service.note %} ({{ service.note }}){% endif %}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>

@@ -1,0 +1,15 @@
+main:
+  - title: About Me
+    url: /#about-me
+  - title: News
+    url: /#news
+  - title: Research
+    url: /#publications
+  - title: Experience
+    url: /#experience
+  - title: Services
+    url: /#services
+  - title: Misc
+    url: /#misc
+  - title: CV
+    url: /hanyh.pdf

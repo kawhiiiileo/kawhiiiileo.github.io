@@ -1,0 +1,163 @@
+.page__content > section {
+  scroll-margin-top: 4rem;
+}
+
+.page__content > section + section {
+  margin-top: 1.5em;
+}
+
+.page__content > section > h2 {
+  margin-top: 0;
+  padding-bottom: 0.5em;
+  border-bottom: 1px solid $border-color;
+  font-size: $type-size-3;
+}
+
+.author__avatar img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.author__native-name {
+  white-space: nowrap;
+}
+
+.news-date {
+  background: #007ec6;
+  color: #fff;
+  font-size: 12px;
+  padding: 1px 5px 2px;
+  white-space: nowrap;
+}
+
+.older-news summary,
+.publication-figure summary {
+  color: #224b8d;
+  cursor: pointer;
+}
+
+.older-news summary {
+  display: list-item;
+  margin: 0.35em 0;
+  font-size: 0.9em;
+}
+
+.pub-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 12px;
+}
+
+.pub-toggle-btn {
+  border: 1px solid #224b8d;
+  background: #fff;
+  color: #224b8d;
+  padding: 4px 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+}
+
+.pub-toggle-btn.is-active,
+.pub-toggle-btn:hover {
+  background: #224b8d;
+  color: #fff;
+}
+
+.pub-toggle-btn:focus-visible {
+  outline: 2px solid #224b8d;
+  outline-offset: 2px;
+}
+
+.pub-panel[hidden] {
+  display: none;
+}
+
+.publication-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 0.9em;
+  }
+}
+
+.publication-venue {
+  display: inline-block;
+  margin-right: 0.3em;
+  padding: 0 0.4em;
+  background: #224b8d;
+  color: #fff;
+  font-size: 0.72em;
+  vertical-align: 0.1em;
+  white-space: nowrap;
+}
+
+a.publication-venue:visited,
+a.publication-venue:hover {
+  color: #fff;
+}
+
+.publication-link {
+  display: inline-block;
+}
+
+.publication-figure {
+  margin-top: 0.2em;
+  font-size: 0.85em;
+
+  img {
+    display: block;
+    max-height: 420px;
+    max-width: 100%;
+    margin-top: 0.5em;
+    object-fit: contain;
+    object-position: left;
+  }
+}
+
+.paper-citations {
+  color: #525c61;
+  font-size: 0.85em;
+}
+
+.pub-stars img {
+  height: 17px;
+  width: auto;
+  vertical-align: middle;
+}
+
+.scholar-count {
+  margin-bottom: 0.25em;
+}
+
+.scholar-date {
+  color: #525c61;
+  font-size: 0.85em;
+}
+
+.experience-list {
+  list-style: none;
+  padding-left: 0;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 0.8em;
+  }
+}
+
+.organization-logo {
+  flex: 0 0 35px;
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.experience-period {
+  color: #525c61;
+  font-size: 0.85em;
+}

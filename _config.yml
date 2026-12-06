@@ -1,0 +1,50 @@
+title: Yuhang Han (韩宇航)
+description: Academic homepage of Yuhang Han, a PhD student at HKUST (GZ) researching multimodal learning and coding agents.
+url: https://kawhiiiileo.github.io
+baseurl: ""
+repository: kawhiiiileo/kawhiiiileo.github.io
+lang: en
+timezone: Asia/Shanghai
+
+author:
+  name: Yuhang Han
+  name_cn: 韩宇航
+  avatar: /avatar.png
+  bio: First-Year PhD Student @ HKUST (GZ)
+  location: Guangzhou, China
+  email: kawhiiileo2@gmail.com
+  github: kawhiiiileo
+  googlescholar: https://scholar.google.com/citations?user=I0V2KAEAAAAJ&hl=zh-CN
+
+include:
+  - _pages
+exclude:
+  - docs
+  - google_scholar_crawler
+  - Gemfile
+  - Gemfile.lock
+  - info.md
+  - LICENSE-TEMPLATE
+  - README.md
+  - scripts
+  - public
+  - dist
+  - vendor
+  - node_modules
+  - package.json
+  - package-lock.json
+  - assets/js/_main.js
+  - assets/js/plugins
+  - assets/js/vendor
+  - _pages/includes
+
+markdown: kramdown
+kramdown:
+  input: GFM
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap

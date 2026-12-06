@@ -1,73 +1,23 @@
-# React + TypeScript + Vite
+# Yuhang Han’s academic homepage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The site uses [bighuang624's AcadHomepage template](https://github.com/bighuang624/bighuang624.github.io), based on [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io). The [template license](LICENSE-TEMPLATE) is included in this repository.
 
-Currently, two official plugins are available:
+## Local preview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Use Ruby 3.3 and Bundler, then run the development server.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```sh
+bundle install
+bundle exec jekyll serve
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Open `http://127.0.0.1:4000/`. Run `JEKYLL_ENV=production bundle exec jekyll build` to generate the static site in `_site/`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Edit the homepage
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Update the sidebar, canonical URL, and Scholar profile in `_config.yml`.
+- Edit the biography in `_pages/includes/intro.md`.
+- Edit published work in `_data/publications.json`, and news, research interests, experience, and service in `_data/academic.json`.
+- Update the navigation in `_data/navigation.yml`. Figures, logos, and the CV are stored at their existing website paths.
+
+Changes on `main` deploy through the existing GitHub Pages workflow. Its `npm run build` step runs Jekyll and writes the publishable files to `dist/`. The [Scholar crawler](google_scholar_crawler/README.md) still refreshes the citation snapshot on its existing schedule.

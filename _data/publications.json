@@ -1,0 +1,271 @@
+[
+  {
+    "badge": "NeurIPS-2026",
+    "image": "twinrouter.png",
+    "imageAlt": "TwinRouterBench project overview",
+    "authors": "P Yang, W Chen, T Yang, P Feng, J Xing, W Guo, Y Yao, Yuhang Han, H Li, et al.",
+    "title": "TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing",
+    "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+    "note": "Accepted in September 2026",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2605.18859"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/CommonstackAI/TwinRouterBench"
+      }
+    ],
+    "stars": "CommonstackAI/TwinRouterBench",
+    "topic": "Agentic Systems & Routing",
+    "kind": "conference"
+  },
+  {
+    "badge": "ECCV-2026",
+    "authorship": "first",
+    "image": "kawhi.png",
+    "imageAlt": "KAWHI method overview",
+    "authors": "Yuhang Han†, Yuyang Wu, Zhengbo Jiao, Yiyu Wang, Xuyang Liu, Shaobo Wang, Hanlin Xu, Xuming Hu, Linfeng Zhang✉",
+    "title": "Bridging Visual Representation and Reinforcement Learning from Verifiable Rewards in Large Vision-Language Models",
+    "venue": "European Conference on Computer Vision (ECCV)",
+    "note": "CCF B",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2603.27375"
+      },
+      {
+        "label": "project page",
+        "url": "https://kawhiiiileo.github.io/KAWHI_PAGE/"
+      }
+    ],
+    "topic": "Multimodal Reinforcement Learning",
+    "kind": "conference"
+  },
+  {
+    "badge": "AAAI-2026",
+    "badgeUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/33131",
+    "authors": "Xuyang Liu, Ziming Wang, Yuhang Han, Yingyao Wang, Jiale Yuan, Jun Song, Bo Zheng, Linfeng Zhang, Siteng Huang, Honggang Chen✉",
+    "title": "Compression with Global Guidance: Towards Training-free High-Resolution MLLMs Acceleration",
+    "image": "globalcom.jpg",
+    "imageAlt": "GlobalCom² compression framework",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "note": "CCF A",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2501.05179"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/xuyang-liu16/GlobalCom2"
+      }
+    ],
+    "stars": "xuyang-liu16/GlobalCom2",
+    "citations": 65,
+    "topic": "Multimodal Acceleration",
+    "kind": "conference"
+  },
+  {
+    "badge": "AAAI-2026",
+    "badgeUrl": "https://ojs.aaai.org/index.php/AAAI/article/view/33131",
+    "authors": "Yuhang Han*†, Xuyang Liu*, Pengxiang Ding, Donglin Wang, Honggang Chen, Qingsen Yan, Siteng Huang✉",
+    "authorship": "co-first",
+    "title": "Filter, Correlate, Compress: Training-Free Token Reduction for MLLM Acceleration",
+    "image": "ficoco.png",
+    "imageAlt": "FiCoCo token reduction framework",
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "note": "CCF A",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2411.17686"
+      },
+      {
+        "label": "project page",
+        "url": "https://ficoco-accelerate.github.io/"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/kawhiiiileo/FiCoCo"
+      }
+    ],
+    "stars": "kawhiiiileo/FiCoCo",
+    "citations": 67,
+    "topic": "Multimodal Acceleration",
+    "kind": "conference"
+  },
+  {
+    "badge": "TMLR-2026",
+    "authorship": "co-first",
+    "image": "mapgd.png",
+    "imageAlt": "MAPGD multi-agent prompt optimization workflow",
+    "authors": "Yichen Han*, Yuhang Han*†, Bojun Liu, Zhengpeng Zhou, Zeng Zhang, Guanyu Liu, Yang Yang, Wenli Wang, Isaac N. Shi, Yunyan, Lewei He, Tianyu Shi✉",
+    "title": "MAPGD: Multi-Agent Prompt Gradient Descent for Collaborative Prompt Optimization",
+    "venue": "Transactions on Machine Learning Research (TMLR)",
+    "note": "Accepted in September 2026",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2509.11361"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/kawhiiiileo/MAPGD"
+      }
+    ],
+    "stars": "kawhiiiileo/MAPGD",
+    "topic": "Multi-Agent Prompt Optimization",
+    "kind": "journal"
+  },
+  {
+    "badge": "RS-2024",
+    "authorship": "first",
+    "image": "luffd-method.png",
+    "imageAlt": "LUFFD-YOLO method: the proposed ESDC2f module with multi-head self-attention (Figure 5)",
+    "authors": "Y Han, B Duan, R Guan, G Yang, Z Zhen✉",
+    "title": "LUFFD-YOLO: A Lightweight Model for UAV Remote Sensing Forest Fire Detection Based on Attention Mechanism and Multi-Level Feature Fusion",
+    "venue": "Remote Sensing",
+    "note": "CAAI B & Q1",
+    "citations": 69,
+    "links": [
+      {
+        "label": "paper",
+        "url": "https://www.mdpi.com/2072-4292/16/12/2177"
+      }
+    ],
+    "kind": "journal",
+    "topic": "Other Topics"
+  },
+  {
+    "badge": "Technical Report",
+    "title": "Holographic Memory System (HMS)",
+    "authorship": "first",
+    "image": "hms-main.png",
+    "imageAlt": "HMS main framework: memory intent planning, evidence reconstruction, and state compilation and response generation",
+    "venue": "Technical report",
+    "contribution": "Contributed to memory system design (first author)",
+    "links": [
+      {
+        "label": "github",
+        "url": "https://github.com/Shadow-Weave/HMS"
+      }
+    ],
+    "stars": "Shadow-Weave/HMS",
+    "kind": "report",
+    "topic": "Other Topics"
+  },
+  {
+    "badge": "Technical Report",
+    "title": "Innovator-VL: A Multimodal Large Language Model for Scientific Discovery",
+    "image": "innovator.png",
+    "imageAlt": "Innovator-VL model architecture",
+    "venue": "Technical report, arXiv:2601.19325",
+    "contribution": "Contributed to scientific training data for SFT and RL",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2601.19325"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/InnovatorLM/Innovator-VL"
+      }
+    ],
+    "stars": "InnovatorLM/Innovator-VL",
+    "kind": "report",
+    "topic": "Other Topics"
+  },
+  {
+    "badge": "arXiv-2610.32324",
+    "authorship": "co-first",
+    "title": "From Visual Affinity to Learning Credit in Multimodal Reinforcement Learning",
+    "authors": "Yuhang Han*, Dingning Liu*, Yujie Chen, Yaojie Zhang, Jingwei Song, Zequn Yang, Xuanming Shang, Li Ding, Zhijiang Guo✉, Linfeng Zhang✉",
+    "venue": "arXiv:2610.32324",
+    "image": "ovc.png",
+    "imageAlt": "OVC framework for visual encoding, evidence calibration, and token-level credit allocation",
+    "topic": "Multimodal Reinforcement Learning",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2610.32324"
+      },
+      {
+        "label": "project page",
+        "url": "https://kawhiiiileo.github.io/OVC_PAGE/"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/kawhiiiileo/OVC"
+      }
+    ],
+    "stars": "kawhiiiileo/OVC",
+    "kind": "preprint"
+  },
+  {
+    "badge": "arXiv-2607.01083",
+    "title": "Staleness-Learning Rate Scaling Laws for Asynchronous RLHF",
+    "image": "async-rlhf-curves.png",
+    "imageAlt": "Qwen3-8B training reward at four learning rates with synchronization interval S=16, from Figure 3 of the revised paper",
+    "authors": "Jingwei Song, Haofeng Xu, Jie Xiao, Chengke Bao, Jingwei Shi, Pengbin Feng, Weixun Wang, Yuhang Han, Chuan Wu, Linfeng Zhang, Bill Shi",
+    "venue": "arXiv:2607.01083",
+    "note": "Revised as Scaling Laws for Collapse in Asynchronous GRPO",
+    "topic": "Asynchronous Reinforcement Learning",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2607.01083v2"
+      },
+      {
+        "label": "Latest revision",
+        "url": "https://arxiv.org/abs/2607.01083"
+      },
+      {
+        "label": "Figure 3",
+        "url": "https://arxiv.org/html/2607.01083v3#S4.F3"
+      }
+    ],
+    "kind": "preprint"
+  },
+  {
+    "badge": "arXiv-2606.01790",
+    "authorship": "co-first",
+    "image": "star-kv.png",
+    "imageAlt": "STaR-KV spatio-temporal KV cache compression framework",
+    "authors": "Yuhang Han*†, Wenzheng Yang*, Yujie Chen, Xiangqi Jin, Yaojie Zhang, Siteng Huang, Linfeng Zhang✉",
+    "title": "STaR-KV: Spatio-Temporal Adaptive Re-weighting for KV Cache Compression in GUI Vision-Language Models",
+    "venue": "arXiv preprint arXiv:2606.01790",
+    "note": "Under review (ACL ARR 2026)",
+    "topic": "Multimodal Acceleration",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2606.01790"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/kawhiiiileo/STaR-KV"
+      }
+    ],
+    "stars": "kawhiiiileo/STaR-KV",
+    "kind": "preprint"
+  },
+  {
+    "badge": "arXiv-2605.20022",
+    "image": "flexdraft.png",
+    "imageAlt": "FlexDraft speculative decoding pipeline",
+    "authors": "Y Zhang, J Huang, Junlong Ke, Yuhang Han, Y Long, T Zhao, B Qi, Linfeng Zhang✉",
+    "title": "FlexDraft: Flexible Speculative Decoding via Attention Tuning and Bonus-Guided Calibration",
+    "venue": "arXiv preprint arXiv:2605.20022",
+    "note": "Under review (NeurIPS 2026)",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2605.20022"
+      }
+    ],
+    "kind": "preprint",
+    "topic": "Other Topics"
+  }
+]

@@ -1,0 +1,4 @@
+<section id="misc" aria-labelledby="misc-heading">
+  <h2 id="misc-heading">😉 Misc</h2>
+  <p>Feel free to connect with me on {% for link in site.data.academic.misc_links %}{% unless forloop.first %} · {% endunless %}<a href="{{ link.url }}">{{ link.text }}</a>{% endfor %}.</p>
+</section>

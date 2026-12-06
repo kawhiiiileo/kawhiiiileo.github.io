@@ -1,0 +1,258 @@
+{
+  "research_interests": [
+    {
+      "title": "Multimodal Acceleration",
+      "works": [
+        {
+          "label": "FiCoCo",
+          "url": "https://ficoco-accelerate.github.io/"
+        },
+        {
+          "label": "GlobalCom²",
+          "url": "https://arxiv.org/abs/2501.05179"
+        },
+        {
+          "label": "STaR-KV",
+          "url": "https://arxiv.org/abs/2606.01790"
+        }
+      ]
+    },
+    {
+      "title": "Multimodal Reinforcement Learning",
+      "works": [
+        {
+          "label": "KAWHI",
+          "url": "https://kawhiiiileo.github.io/KAWHI_PAGE/"
+        },
+        {
+          "label": "OVC",
+          "url": "https://kawhiiiileo.github.io/OVC_PAGE/"
+        },
+        {
+          "label": "Innovator-VL",
+          "url": "https://innovatorlm.github.io/Innovator-VL/"
+        }
+      ]
+    },
+    {
+      "title": "AI Memory (RSI)",
+      "works": [
+        {
+          "label": "HMS",
+          "url": "https://github.com/Shadow-Weave/HMS"
+        }
+      ]
+    },
+    {
+      "title": "Coding Agents (RSI)",
+      "works": [
+        {
+          "label": "Endless Frontier · Ongoing",
+          "url": "#experience"
+        }
+      ]
+    }
+  ],
+  "citations": 337,
+  "citations_saved_on": "2026-11-24T15:55:54+08:00",
+  "recent_news": [
+    {
+      "date": "2026/09",
+      "content": "**[NeurIPS'26]** [TwinRouterBench](https://arxiv.org/abs/2605.18859) has been accepted to **NeurIPS 2026**! See [Code](https://github.com/CommonstackAI/TwinRouterBench) for more details."
+    },
+    {
+      "date": "2026/09",
+      "content": "**[TMLR]** [MAPGD](https://arxiv.org/abs/2509.11361) has been accepted to **Transactions on Machine Learning Research (TMLR)**! See [Code](https://github.com/kawhiiiileo/MAPGD) for more details."
+    },
+    {
+      "date": "2026/06",
+      "content": "**[ECCV'26]** [KAWHI](https://kawhiiiileo.github.io/KAWHI_PAGE/) got accepted to ECCV 2026!"
+    },
+    {
+      "date": "2026/06",
+      "content": "**[Preprint]** We released [STaR-KV](https://arxiv.org/abs/2606.01790), a training-free method for KV cache compression in GUI agents!"
+    },
+    {
+      "date": "2026/05",
+      "content": "**[Preprint]** We released two papers: [TwinRouterBench](https://arxiv.org/abs/2605.18859) and [FlexDraft](https://arxiv.org/abs/2605.20022)!"
+    },
+    {
+      "date": "2026/03",
+      "content": "**[Preprint]** We released [KAWHI](https://kawhiiiileo.github.io/KAWHI_PAGE/), a plug-and-play reward reweighting mechanism that explicitly incorporates structured visual information into uniform reward policy optimization methods! See [Project page](https://kawhiiiileo.github.io/KAWHI_PAGE/) for more details!"
+    },
+    {
+      "date": "2026/01",
+      "content": "**[Technical Report]** We released [Innovator-VL](https://innovatorlm.github.io/Innovator-VL/), a multimodal large language model tailored for scientific discovery! See [Project page](https://innovatorlm.github.io/Innovator-VL/) for more details!"
+    },
+    {
+      "date": "2025/11",
+      "content": "**[AAAI'26]** Two papers ([FiCoCo](https://ficoco-accelerate.github.io/) and [GlobalCom²](https://arxiv.org/abs/2501.05179)) got accepted for AAAI 2026 on training-free acceleration for high-resolution MLLMs!"
+    }
+  ],
+  "older_news": [
+    {
+      "date": "2025/10",
+      "content": "Joined **EPIC Lab @ SJTU** as Research Assistant, focusing on accelerating diffusion LLMs via remasking & RL-driven optimization."
+    },
+    {
+      "date": "2025/09",
+      "content": "**[Preprint]** We released [MAPGD](https://arxiv.org/abs/2509.11361), a multi-agent collaborative framework for instruction optimization! See [Code](https://github.com/kawhiiiileo/MAPGD) for more details!"
+    },
+    {
+      "date": "2025/01",
+      "content": "**[Preprint]** We released [GlobalCom²](https://arxiv.org/abs/2501.05179), a global-to-local training-free acceleration method for high-resolution MLLMs! See [Code](https://github.com/xuyang-liu16/GlobalCom2) for more details!"
+    },
+    {
+      "date": "2024/11",
+      "content": "**[Preprint]** We released [FiCoCo](https://ficoco-accelerate.github.io/), a unified paradigm for training-free token reduction in MLLMs! See [Project page](https://ficoco-accelerate.github.io/) for more details!"
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Research Intern",
+      "institution": "Endless Frontier",
+      "logo": "endless-frontier.png",
+      "organizationUrl": "https://endlessfrontier.tech/",
+      "period": "Present",
+      "topic": "Coding agents for recursive self-improvement (RSI)",
+      "outputs": []
+    },
+    {
+      "role": "Research Intern",
+      "institution": "DP Technology",
+      "logo": "dp-technology.png",
+      "organizationUrl": "https://www.dp.tech/en",
+      "period": "June 2026 – September 2026",
+      "location": "Shanghai, China",
+      "team": "Foundation Model / Base Model group",
+      "topic": "Foundation model post-training, reinforcement learning, and on-policy distillation",
+      "outputs": []
+    },
+    {
+      "role": "Research Intern",
+      "institution": "QwenC, Alibaba",
+      "logo": "qwen.png",
+      "organizationUrl": "https://qwen.ai/",
+      "period": "April 2026 – May 2026",
+      "location": "Guangzhou, China",
+      "team": "Multimodal Reasoning & Agent Team",
+      "topic": "Multimodal reasoning and agent systems for vision-language tasks",
+      "outputs": []
+    },
+    {
+      "role": "Research Assistant",
+      "institution": "EPIC Lab, Shanghai Jiao Tong University",
+      "logo": "epic.jpg",
+      "organizationUrl": "https://www.zhanglinfeng.tech/",
+      "period": "October 2025 – Present",
+      "location": "Shanghai, China",
+      "advisor": "Prof. Linfeng Zhang",
+      "topic": "Diffusion large language model and MLLM RL",
+      "outputs": [
+        {
+          "text": "Innovator-VL",
+          "url": "https://github.com/InnovatorLM/Innovator-VL"
+        },
+        {
+          "text": "KAWHI",
+          "url": "https://kawhiiiileo.github.io/KAWHI_PAGE/"
+        },
+        {
+          "text": "STaR-KV",
+          "url": "https://github.com/kawhiiiileo/STaR-KV"
+        }
+      ]
+    },
+    {
+      "role": "Research Assistant",
+      "institution": "MiLab, Westlake University",
+      "logo": "westlake.png",
+      "organizationUrl": "https://milab.westlake.edu.cn/",
+      "period": "Aug. 2024 – Dec. 2024",
+      "location": "Hangzhou, China",
+      "advisor": "Dr. Siteng Huang, Prof. Donglin Wang",
+      "topic": "Efficient Multimodal Large Language Model",
+      "outputs": [
+        {
+          "text": "FiCoCo",
+          "url": "https://github.com/kawhiiiileo/FiCoCo"
+        }
+      ]
+    }
+  ],
+  "honors": [
+    {
+      "title": "Outstanding Graduate of Northeast Forestry University",
+      "year": "2025"
+    },
+    {
+      "title": "Merit Student of Northeast Forestry University",
+      "year": "2024"
+    },
+    {
+      "title": "Excellent Communist Youth League Member of Northeast Forestry University",
+      "year": "2023"
+    },
+    {
+      "title": "First-Class Scholarship of Northeast Forestry University",
+      "year": "2021–2024",
+      "level": "6 times"
+    }
+  ],
+  "competitions": [
+    {
+      "title": "MathorCup Big Data Challenge",
+      "year": "2023",
+      "level": "National First Prize"
+    },
+    {
+      "title": "National Mathematical Modeling Competition",
+      "year": "2024",
+      "level": "Heilongjiang First Prize"
+    },
+    {
+      "title": "Northeast Three Provinces Math Modeling",
+      "year": "2024",
+      "level": "Heilongjiang First Prize"
+    },
+    {
+      "title": "iCAN Innovation and Entrepreneurship",
+      "year": "2023",
+      "level": "Heilongjiang Second Prize"
+    },
+    {
+      "title": "National Business Elite Challenge",
+      "year": "2023",
+      "level": "National Third Prize"
+    },
+    {
+      "title": "Lanqiao Cup Programming Contest",
+      "year": "2022",
+      "level": "Heilongjiang Third Prize"
+    }
+  ],
+  "conference_services": [
+    {
+      "name": "AAAI Conference on Artificial Intelligence",
+      "url": "https://aaai.org/conference/aaii/",
+      "note": "AAAI 2026"
+    },
+    {
+      "name": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+      "url": "https://ieeexplore.ieee.org/xpl/conhome/1000147/all-proceedings",
+      "note": "CVPR"
+    },
+    {
+      "name": "International Joint Conference on Artificial Intelligence",
+      "url": "https://www.ijcai.org/",
+      "note": "IJCAI"
+    }
+  ],
+  "journal_services": [],
+  "misc_links": [
+    {
+      "text": "GitHub",
+      "url": "https://github.com/kawhiiiileo"
+    }
+  ]
+}
