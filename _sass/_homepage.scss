@@ -90,6 +90,13 @@
   display: none;
 }
 
+.publication-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1em;
+  color: $text-color;
+}
+
 .publication-badge {
   height: 20px;
   width: auto;

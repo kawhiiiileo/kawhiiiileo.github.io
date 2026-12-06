@@ -9,6 +9,12 @@
     <button type="button" class="pub-toggle-btn" aria-controls="pub-selected" aria-pressed="false">Research Focus</button>
   </div>
 
+  <p class="publication-legend">
+    <span><strong>*</strong> Equal contribution</span>
+    <span><strong>↑</strong> Project head</span>
+    <span><strong>✉</strong> Corresponding author</span>
+  </p>
+
   <div id="pub-all" class="pub-panel">
     <p class="scholar-count">
       <a class="all_citation_badges" href="{{ site.author.googlescholar | escape }}" data-scholar-snapshot="{{ '/gs_data_shieldsio.json' | relative_url }}" data-saved-on="{{ academic.citations_saved_on }}" title="Saved {{ academic.citations_saved_on | date: '%b %-d, %Y' }}" target="_blank" rel="noopener noreferrer">{% assign total_badge = '/assets/badges/paper-citations-' | append: academic.citations | append: '.svg' %}{% assign total_url = 'https://img.shields.io/badge/Paper%20Citations-' | append: academic.citations | append: '-blue?style=social&logo=googlescholar' %}{% assign total_alt = 'Paper Citations: ' | append: academic.citations %}{% include shields-badge.html path=total_badge url=total_url alt=total_alt %}</a>
