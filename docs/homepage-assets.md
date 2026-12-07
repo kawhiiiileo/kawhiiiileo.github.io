@@ -17,6 +17,9 @@ The homepage uses the AcadHomepage layout from [bighuang624](https://github.com/
 | `organizations/endless-frontier.png` | [Endless Frontier official GitHub account](https://github.com/endless-frontier), profile logo |
 | `organizations/dp-technology.png` | [DP Technology](https://www.dp.tech/en), official site icon at `/dp-favicon.png` |
 | `organizations/qwen.png` | [Qwen](https://qwen.ai/), official site icon |
+| `organizations/hkust-gz.png` | [HKUST (Guangzhou) official site icon](https://material.hkust-gz.edu.cn/wp-content/uploads/2023/04/cropped-favicon-1-1-192x192.png) |
+| `organizations/sjtu.png` | [Shanghai Jiao Tong University official site icon](https://en.sjtu.edu.cn/favicon.ico) |
+| `organizations/damo.png` | [Alibaba DAMO Academy official site icon](https://img.alicdn.com/tfs/TB11wf2XwDqK1RjSZSyXXaxEVXa-64-64.png) |
 | `organizations/epic.jpg` | [SJTU EPIC Lab official GitHub account](https://github.com/SJTU-EPIC-Lab), profile logo |
 | `organizations/westlake.png` | [Westlake Autonomous Intelligence Lab](https://westlake-autolab.github.io/), university logo at `assets/img/WU.png` |
 

@@ -1,5 +1,5 @@
 title: Yuhang Han (韩宇航)
-description: Academic homepage of Yuhang Han, a PhD student at HKUST (GZ) researching multimodal learning and coding agents.
+description: Academic homepage of Yuhang Han, a PhD student jointly trained at HKUST (Guangzhou) and Shanghai Jiao Tong University, working on recursive self-improvement and parametric memory.
 url: https://kawhiiiileo.github.io
 baseurl: ""
 repository: kawhiiiileo/kawhiiiileo.github.io
@@ -10,9 +10,9 @@ author:
   name: Yuhang Han
   name_cn: 韩宇航
   avatar: /avatar.png
-  bio: First-Year PhD Student @ HKUST (GZ)
+  bio: First-year PhD student at HKUST (GZ) and SJTU
   location: Guangzhou, China
-  email: kawhiiileo2@gmail.com
+  email: yhan279@connect.hkust-gz.edu.cn
   github: kawhiiiileo
   googlescholar: https://scholar.google.com/citations?user=I0V2KAEAAAAJ&hl=zh-CN
 
