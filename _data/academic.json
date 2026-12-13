@@ -53,9 +53,13 @@
       ]
     }
   ],
-  "citations": 349,
-  "citations_saved_on": "2026-12-07T16:40:21+08:00",
+  "citations": 359,
+  "citations_saved_on": "2026-12-14T05:56:38+08:00",
   "recent_news": [
+    {
+      "date": "2026/12/08",
+      "content": "**[Preprint]** We released [RayMem](https://arxiv.org/abs/2612.13043), a memory that indexes visual patches by camera rays to improve scene consistency in video world models without estimating depth. [Project page](https://shadow-weave.github.io/RayMem/) · [Code](https://github.com/Shadow-Weave/RayMem)"
+    },
     {
       "date": "2026/11/30",
       "content": "**[Preprint]** We released [PMM](https://arxiv.org/abs/2611.41408), a method that uses code to search long-video memories and inspect frames on demand. [Project page](https://shadow-weave.github.io/PMM/) · [Code](https://github.com/Shadow-Weave/PMM)"

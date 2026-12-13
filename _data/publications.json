@@ -18,6 +18,7 @@
       }
     ],
     "stars": "CommonstackAI/TwinRouterBench",
+    "citations": 20,
     "topic": "Agentic Systems & Routing",
     "kind": "conference"
   },
@@ -92,7 +93,7 @@
       }
     ],
     "stars": "kawhiiiileo/FiCoCo",
-    "citations": 67,
+    "citations": 70,
     "topic": "Multimodal Acceleration",
     "kind": "conference"
   },
@@ -128,7 +129,7 @@
     "title": "LUFFD-YOLO: A Lightweight Model for UAV Remote Sensing Forest Fire Detection Based on Attention Mechanism and Multi-Level Feature Fusion",
     "venue": "Remote Sensing",
     "note": "CAAI B & Q1",
-    "citations": 69,
+    "citations": 72,
     "links": [
       {
         "label": "paper",
@@ -176,6 +177,33 @@
     "stars": "InnovatorLM/Innovator-VL",
     "kind": "report",
     "topic": "Other Topics"
+  },
+  {
+    "badge": "arXiv-2612.13043",
+    "title": "RayMem: Ray-Indexed Memory for Consistent Video World Models",
+    "authors": "Leyan Chen*, Li Ding*, Yang Hu, Xuanming Shang, Yuhang Han, Zequn Yang✉",
+    "venue": "arXiv preprint arXiv:2612.13043, 2026",
+    "topic": "AI Memory",
+    "links": [
+      {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2612.13043"
+      },
+      {
+        "label": "project page",
+        "url": "https://shadow-weave.github.io/RayMem/"
+      },
+      {
+        "label": "github",
+        "url": "https://github.com/Shadow-Weave/RayMem"
+      },
+      {
+        "label": "checkpoints",
+        "url": "https://huggingface.co/Shadow-Weave/RayMem"
+      }
+    ],
+    "stars": "Shadow-Weave/RayMem",
+    "kind": "preprint"
   },
   {
     "badge": "arXiv-2611.41408",
